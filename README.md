@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Fares Al-Fifi
 
-<!--
-**farisalfaifi/farisalfaifi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Security graduate (Saudi Electronic University, GPA 3.98/4.00) aiming for an entry-level **SOC Analyst** role.
 
-Here are some ideas to get you started:
+## What I'm practicing
+- Log analysis and security monitoring
+- Incident response and vulnerability assessment
+- Network traffic analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Splunk, Wireshark, Nmap, Linux, Windows Server
+
+## Projects
+Projects are being added here as I complete them. Each one will have its own write-up.
+
+## Contact
+- Email: farsfifi186@gmail.com
+- LinkedIn: https://www.linkedin.com/in/faris-suleiman-alfaifi-2636133a6
